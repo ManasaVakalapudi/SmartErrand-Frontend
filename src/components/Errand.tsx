@@ -17,7 +17,7 @@ const Errand = ({ errand }: ErrandProps) => {
         <p>
           📍 {errand.pickUpLocation.address} → {errand.dropOffLocation.address}
         </p>
-        <p className="font-semibold text-gray-800 mt-2">₹{errand.price}</p>
+        <p className="font-semibold text-gray-800 mt-2">₹{errand.price.toFixed(2)}</p>
       </div>
       <div className="border-2 rounded-md text-xs font-medium">
        <ErrandStatusBadge status={errand.status} />
